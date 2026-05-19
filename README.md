@@ -1,3 +1,9 @@
+# Archived Repository
+
+This repository has been consolidated into the master portfolio repository:
+
+https://github.com/LakshmiMounikaPulicharla/cybersecurity-internship-portfolio
+
 # Incident Response & Security Breach Simulation
 
 ## Project Overview
